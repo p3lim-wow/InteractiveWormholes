@@ -321,6 +321,12 @@ addon.data[134981] = { -- Eversong Woods
 	y = 0.5434,
 	tooltipMap = 2395,
 }
+addon.data[144000] = { -- The Coiled Isle
+	mapID = 2512,
+	x = 0.3843,
+	y = 0.5689,
+	tooltipMap = 2512,
+}
 addon.data[134982] = { -- "Leap first and worry about the consequences later!"
 	mapID = 2537, -- Quel'Thalas
 	x = 0.0854,
