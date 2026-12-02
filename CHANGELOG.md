@@ -1,3 +1,8 @@
+### Changes in 120107.89-Release:
+
+- Added: Support for The Coiled Isle wormhole destination
+- Changed: Update Interface version
+
 ### Changes in 120105.88-Release:
 
 - Changed: Don't skip gossip when there are quests
