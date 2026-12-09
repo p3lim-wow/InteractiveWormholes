@@ -27,6 +27,7 @@ globals = {
 read_globals = {
 	-- library
 	table = {fields = {'count'}},
+	math = {fields = {'lerp', 'saturate'}},
 
 	-- FrameXML objects
 	'FlagsUtil',
@@ -52,9 +53,7 @@ read_globals = {
 	'GenerateClosure',
 	'GenerateFlatClosure',
 	'HideUIPanel',
-	'Lerp',
 	'RegisterAttributeDriver',
-	'Saturate',
 	'ShowUIPanel',
 	'StaticPopup_Show',
 

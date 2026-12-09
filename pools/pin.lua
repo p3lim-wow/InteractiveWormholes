@@ -103,7 +103,7 @@ local function updatePins()
 	for _, data in next, providers do
 		if data.pins:GetNumActive() > 0 then
 			local overlayWidth, overlayHeight = data.overlay:GetSize()
-			local scale = canvasScaleFactor * Lerp(data.pinScale, data.pinScale + data.zoomMultiplier, Saturate(canvasZoom))
+			local scale = canvasScaleFactor * math.lerp(data.pinScale, data.pinScale + data.zoomMultiplier, math.saturate(canvasZoom))
 
 			for pin in data.pins:EnumerateActive() do
 				local x, y = unpack(data.positions[pin])
