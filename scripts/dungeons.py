@@ -13,9 +13,10 @@ for row in util.dbc('spellflyoutitem'):
     flyoutSpells.append(row.SpellID)
 
 spellNames = {}
-for row in util.dbc('spellname'):
-  if row.ID in flyoutSpells:
-    spellNames[row.ID] = row.Name_lang
+if util.interface < 120200:
+  for row in util.dbc('spellname'):
+    if row.ID in flyoutSpells:
+      spellNames[row.ID] = row.Name_lang
 
 spellFaction = {}
 # BUG: missing faction data for Siege of Boralus
@@ -53,6 +54,9 @@ for row in util.dbc('spell'):
       dungeonSpells[dungeonName] = row.ID
     else:
       util.bail(f'ERROR: something went wrong for row "{row.ID}" for dungeon "{dungeonName}"')
+
+    if util.interface >= 120200:
+      spellNames[row.ID] = row.Name_lang
 
 dungeons = {}
 for row in util.dbc('journalinstance'):
