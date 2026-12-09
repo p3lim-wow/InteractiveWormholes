@@ -3,6 +3,7 @@ local _, addon = ...
 local H = UnitFactionGroup('player') == 'Horde'
 addon.dungeons = {
 	[65] = 424142, -- Path of the Tidehunter (Throne of the Tides)
+	[67] = 1326101, -- Path of the Shattered Core (The Stonecore)
 	[68] = 410080, -- Path of Wind's Domain (The Vortex Pinnacle)
 	[71] = 445424, -- Path of the Twilight Fortress (Grim Batol)
 	[246] = 131232, -- Path of the Necromancer (Scholomance)
@@ -46,7 +47,7 @@ addon.dungeons = {
 	[1186] = 354466, -- Path of the Ascendant (Spires of Ascension)
 	[1187] = 354467, -- Path of the Undefeated (Theater of Pain)
 	[1188] = 354468, -- Path of the Scheming Loa (De Other Side)
-	[1189] = 354469, -- Path of the Stone Warden (Sanguine Depths)
+	[1189] = 354469, -- Path of the Crimson Catacombs (Sanguine Depths)
 	[1190] = 373190, -- Path of the Sire (Castle Nathria)
 	[1193] = 373191, -- Path of the Tormented Soul (Sanctum of Domination)
 	[1194] = 367416, -- Path of the Streetwise Merchant (Tazavesh, the Veiled Market)
@@ -84,4 +85,5 @@ addon.dungeons = {
 	[1315] = 1254559, -- Path of Cavernous Depths (Maisara Caverns)
 	[1316] = 1254563, -- Path of the Fractured Core (Nexus-Point Xenas)
 	[1322] = 1286812, -- Path of Venomous Evolution (Altar of Fangs)
+	[1329] = 1326003, -- Path of the Thraegar Hunter (Thraegar's Stand)
 }
