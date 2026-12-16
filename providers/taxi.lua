@@ -294,7 +294,7 @@ local function OnTaxiOpened()
 
 	local mapID = addon:GetPlayerMapID()
 	local taxiMapInfo = C_Map.GetMapInfo(taxiMapID)
-	if taxiMapInfo.mapType == Enum.UIMapType.Continent then
+	if taxiMapInfo.mapType > Enum.UIMapType.Continent then
 		-- use the nearest continent as the source for taxi nodes
 		local mapInfo = C_Map.GetMapInfo(mapID)
 		while mapInfo.mapType > Enum.UIMapType.Continent do
