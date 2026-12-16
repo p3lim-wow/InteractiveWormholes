@@ -204,6 +204,27 @@ addon.data[140133] = { -- Teleport to the Voidstorm.
 	},
 }
 
+-- Winter Veil express transportation
+addon.data[131325] = { -- from Orgrimmar to Hillsbrad Foothills (Horde)
+	mapID = 25, -- Hillsbrad Foothills
+	x = 0.4526,
+	y = 0.4218,
+	tooltipMap = 25,
+}
+addon.data[131324] = addon.data[131325] -- from Ironforge to Hillsbrad Foothills (Alliance)
+addon.data[131316] = { -- from Dornogal to Orgrimmar (Horde)
+	mapID = 85, -- Orgrimmar
+	x = 0.5057,
+	y = 0.7965,
+	tooltipMap = 85,
+}
+addon.data[131315] = { -- from Dornogal to Ironforge (Alliance)
+	mapID = 87, -- Ironforge
+	x = 0.3335,
+	y = 0.7071,
+	tooltipMap = 87,
+}
+
 -- special node used to add source pins for taxi destinations
 addon.data[0] = {
 	atlas = 'Taxi_Frame_Green',
