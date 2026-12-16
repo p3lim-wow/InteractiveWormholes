@@ -1,3 +1,8 @@
+### Changes in 120107.90-Release:
+
+- Added: Support for Winter Veil express tranportations (sled to Hillsbrad Foothills)
+- Fixed: Taxi sometimes not showing destinations for parent maps
+
 ### Changes in 120107.89-Release:
 
 - Added: Support for The Coiled Isle wormhole destination
