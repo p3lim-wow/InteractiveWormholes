@@ -23,6 +23,16 @@ local ShouldUseInstanceMap; do
 	end
 end
 
+local function GetNearestContinentMapID(mapID)
+	local mapInfo = C_Map.GetMapInfo(mapID)
+	while mapInfo and mapInfo.mapType > Enum.UIMapType.Continent and mapInfo.parentMapID ~= 0 do
+		mapID = mapInfo.parentMapID
+		mapInfo = C_Map.GetMapInfo(mapID)
+	end
+
+	return mapID
+end
+
 local provider = addon:CreatePinProvider()
 local taxiData = addon:T()
 
@@ -296,11 +306,7 @@ local function OnTaxiOpened()
 	local taxiMapInfo = C_Map.GetMapInfo(taxiMapID)
 	if taxiMapInfo.mapType > Enum.UIMapType.Continent then
 		-- use the nearest continent as the source for taxi nodes
-		local mapInfo = C_Map.GetMapInfo(mapID)
-		while mapInfo.mapType > Enum.UIMapType.Continent do
-			mapID = mapInfo.parentMapID
-			mapInfo = C_Map.GetMapInfo(mapID)
-		end
+		mapID = GetNearestContinentMapID(mapID)
 
 		-- gather taxi nodes from that map
 		for _, zoneInfo in next, C_Map.GetMapChildrenInfo(mapID, Enum.UIMapType.Zone, true) do
@@ -320,6 +326,9 @@ local function OnTaxiOpened()
 				taxiData[taxiNodeInfo.slotIndex] = taxiNodeInfo
 			end
 		end
+
+		-- resolve to the nearest continent so we can zoom out to it
+		mapID = GetNearestContinentMapID(mapID)
 	end
 
 	if addon:GetOption('taxiContinent') then
